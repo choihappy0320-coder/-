@@ -1,0 +1,591 @@
+/* =========================
+   Behind the Veil
+   style.css
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:
+    "Pretendard",
+    "Noto Sans KR",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+    background:
+    linear-gradient(
+    135deg,
+    #eef3ff,
+    #f8fbff);
+
+    color:#222;
+
+    line-height:1.7;
+}
+
+
+/* ================= NAV ================= */
+
+.navbar{
+
+    position:fixed;
+
+    top:0;
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 60px;
+
+    backdrop-filter:blur(20px);
+
+    background:rgba(255,255,255,.72);
+
+    border-bottom:1px solid rgba(255,255,255,.4);
+
+    z-index:999;
+
+}
+
+.logo{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    color:#2b4eff;
+
+}
+
+.navbar ul{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:40px;
+
+}
+
+.navbar a{
+
+    color:#333;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.25s;
+
+}
+
+.navbar a:hover{
+
+    color:#2b4eff;
+
+}
+
+
+/* ================= HERO ================= */
+
+.hero{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:40px;
+
+    background:
+    radial-gradient(circle at top,
+    #dce9ff,
+    #eef3ff,
+    white);
+
+}
+
+.hero-content{
+
+    max-width:850px;
+
+}
+
+.hero h1{
+
+    font-size:72px;
+
+    font-weight:800;
+
+    margin-bottom:15px;
+
+    color:#1d2d50;
+
+}
+
+.hero h2{
+
+    font-size:32px;
+
+    font-weight:600;
+
+    color:#4d5f80;
+
+    margin-bottom:35px;
+
+}
+
+.hero p{
+
+    font-size:21px;
+
+    color:#666;
+
+    margin-bottom:45px;
+
+}
+
+
+/* ================= BUTTON ================= */
+
+.btn{
+
+    display:inline-block;
+
+    padding:16px 38px;
+
+    border:none;
+
+    border-radius:999px;
+
+    background:#2b4eff;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+    box-shadow:
+    0 10px 25px
+    rgba(43,78,255,.25);
+
+}
+
+.btn:hover{
+
+    transform:translateY(-3px);
+
+    background:#2142dd;
+
+}
+
+.btn:active{
+
+    transform:scale(.97);
+
+}
+
+
+/* ================= SECTION ================= */
+
+section{
+
+    max-width:1100px;
+
+    margin:120px auto;
+
+    padding:0 25px;
+
+}
+
+section h2{
+
+    text-align:center;
+
+    font-size:42px;
+
+    margin-bottom:30px;
+
+    color:#23395d;
+
+}
+
+
+/* ================= GLASS ================= */
+
+.glass{
+
+    background:rgba(255,255,255,.72);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:28px;
+
+    padding:55px;
+
+    box-shadow:
+
+    0 20px 40px
+
+    rgba(0,0,0,.08);
+
+}
+
+
+/* ================= CARDS ================= */
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+.card{
+
+    background:white;
+
+    border-radius:22px;
+
+    padding:35px;
+
+    text-align:center;
+
+    transition:.35s;
+
+    box-shadow:
+
+    0 15px 30px
+
+    rgba(0,0,0,.06);
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.card h3{
+
+    margin-bottom:18px;
+
+    color:#2b4eff;
+
+}
+
+
+/* ================= EXPERIENCE ================= */
+
+#experience{
+
+    text-align:center;
+
+}
+
+#experience p{
+
+    margin-bottom:35px;
+
+    font-size:20px;
+
+}
+
+
+/* ================= QUIZ ================= */
+
+#quiz{
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:50px;
+
+    box-shadow:
+
+    0 15px 35px
+
+    rgba(0,0,0,.08);
+
+}
+
+#questionBox{
+
+    font-size:30px;
+
+    font-weight:700;
+
+    margin-bottom:35px;
+
+    color:#23395d;
+
+}
+
+#answerBox{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+    margin-bottom:40px;
+
+}
+
+.option{
+
+    padding:18px;
+
+    border-radius:16px;
+
+    background:#edf3ff;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    border:2px solid transparent;
+
+}
+
+.option:hover{
+
+    border-color:#2b4eff;
+
+    background:white;
+
+}
+
+.option.selected{
+
+    border-color:#2b4eff;
+
+    background:#dfe8ff;
+
+}
+
+
+/* ================= RESULT ================= */
+
+#result{
+
+    text-align:center;
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:55px;
+
+    box-shadow:
+
+    0 15px 35px
+
+    rgba(0,0,0,.08);
+
+}
+
+.score{
+
+    margin:45px auto;
+
+}
+
+.score span{
+
+    font-size:18px;
+
+    color:#777;
+
+}
+
+.score h1{
+
+    font-size:90px;
+
+    color:#2b4eff;
+
+}
+
+
+/* ================= REFLECTION ================= */
+
+#reflection{
+
+    text-align:center;
+
+}
+
+textarea{
+
+    width:100%;
+
+    min-height:220px;
+
+    margin:35px 0;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    border:1px solid #d8d8d8;
+
+    resize:vertical;
+
+    font-size:17px;
+
+    font-family:inherit;
+
+}
+
+
+/* ================= FOOTER ================= */
+
+footer{
+
+    margin-top:120px;
+
+    padding:60px;
+
+    text-align:center;
+
+    background:#1f2a44;
+
+    color:white;
+
+}
+
+footer p{
+
+    margin:10px 0;
+
+}
+
+
+/* ================= UTIL ================= */
+
+.hidden{
+
+    display:none;
+
+}
+
+
+/* ================= ANIMATION ================= */
+
+.hero-content{
+
+    animation:fadeUp 1s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+.navbar{
+
+padding:18px 22px;
+
+}
+
+.navbar ul{
+
+display:none;
+
+}
+
+.hero h1{
+
+font-size:46px;
+
+}
+
+.hero h2{
+
+font-size:24px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+section h2{
+
+font-size:32px;
+
+}
+
+.glass{
+
+padding:35px;
+
+}
+
+.score h1{
+
+font-size:60px;
+
+}
+
+}
